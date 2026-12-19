@@ -2,6 +2,9 @@
 export const BASE = "https://altstore-repo.rejzek.me";
 export const releases = {
   "com.simonrejzek.tempo": [
+    { version: "0.1.2", buildVersion: "3", date: "2026-12-19", size: 328387152, minOSVersion: "18.0", sha256: "d7ca945581bf961c81a13da6edadc847ad1b9477dc8984d8175336c85951dc2b",
+      downloadURL: "https://github.com/simonrejzek/altstore-repo/releases/download/tempo-0.1.2/Tempo-0.1.2.ipa",
+      localizedDescription: "ECG fixed.\n• Tempo now starts the ECG the way the WHOOP app does; the old build sent the stop signal instead of start.\n• Live ECG waveform from the strap while you record.\n• Pick the wrist you wear your WHOOP on (left or right) before each reading, like WHOOP." },
     { version: "0.1.1", buildVersion: "2", date: "2026-12-19", size: 328376260, minOSVersion: "18.0", sha256: "306d511f901a573c58d2b289b025b3023420af4c49ed6f998f4366f76440916e",
       downloadURL: "https://github.com/simonrejzek/altstore-repo/releases/download/tempo-0.1.1/Tempo-0.1.1.ipa",
       localizedDescription: "ECG on WHOOP MG.\n• Take an ECG from Health → Heart Screener: place your fingers, calibrating, then the live waveform for 30 seconds, like WHOOP.\n• Heart Screener shows your last reading and all ECG reports.\n• The WHOOP device page shows the WHOOP photo, and the firmware warning is gone.\n• A Helio strap that is no longer paired disappears from Devices; add it again from Add device." },
