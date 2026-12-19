@@ -50,6 +50,16 @@
       ],
       "versions": [
         {
+          "version": "0.1.1",
+          "buildVersion": "2",
+          "date": "2026-12-19",
+          "size": 328376260,
+          "minOSVersion": "18.0",
+          "sha256": "306d511f901a573c58d2b289b025b3023420af4c49ed6f998f4366f76440916e",
+          "downloadURL": "https://github.com/simonrejzek/altstore-repo/releases/download/tempo-0.1.1/Tempo-0.1.1.ipa",
+          "localizedDescription": "ECG on WHOOP MG.\n• Take an ECG from Health → Heart Screener: place your fingers, calibrating, then the live waveform for 30 seconds, like WHOOP.\n• Heart Screener shows your last reading and all ECG reports.\n• The WHOOP device page shows the WHOOP photo, and the firmware warning is gone.\n• A Helio strap that is no longer paired disappears from Devices; add it again from Add device."
+        },
+        {
           "version": "0.1.0",
           "buildVersion": "1",
           "date": "2026-12-19",
@@ -75,11 +85,11 @@
           "NSLocalNetworkUsageDescription": "Tempo loads its demo data from the control server on your Mac."
         }
       },
-      "version": "0.1.0",
+      "version": "0.1.1",
       "versionDate": "2026-12-19",
-      "versionDescription": "First public build.\n• Sign in with your Tempo account (checked by the server); nothing syncs until you do.\n• Apple Health export: sleep, HRV, resting heart rate, respiratory rate, SpO2, steps, heart rate.\n• HidrateSpark bottle sync fixes.\n• ECG on WHOOP MG (beta, in the developer menu).",
-      "downloadURL": "https://github.com/simonrejzek/altstore-repo/releases/download/tempo-0.1.0/Tempo-0.1.0.ipa",
-      "size": 328292428
+      "versionDescription": "ECG on WHOOP MG.\n• Take an ECG from Health → Heart Screener: place your fingers, calibrating, then the live waveform for 30 seconds, like WHOOP.\n• Heart Screener shows your last reading and all ECG reports.\n• The WHOOP device page shows the WHOOP photo, and the firmware warning is gone.\n• A Helio strap that is no longer paired disappears from Devices; add it again from Add device.",
+      "downloadURL": "https://github.com/simonrejzek/altstore-repo/releases/download/tempo-0.1.1/Tempo-0.1.1.ipa",
+      "size": 328376260
     }
   ],
   "news": [
