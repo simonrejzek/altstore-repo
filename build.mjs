@@ -4,6 +4,7 @@ const img = (f) => `${BASE}/img/${f}`;
 const source = {
   name: "Simon Rejzek",
   identifier: "me.rejzek.altstore-repo",
+  version: 2,
   subtitle: "Apps by Simon Rejzek, signed by you.",
   description: "Personal AltStore source of Simon Rejzek (rejzek.me). Updates show up in AltStore and SideStore automatically.",
   iconURL: img("simon.png"),
