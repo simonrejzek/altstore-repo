@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Simon Rejzek · AltStore source</title>
 <meta name="description" content="Add Simon Rejzek's AltStore source to install Tempo and future apps with AltStore or SideStore.">
-<meta name="theme-color" content="#0a0d10">
+<meta name="theme-color" content="#000000">
 <meta property="og:title" content="Simon Rejzek · AltStore source">
 <meta property="og:description" content="Install Tempo with AltStore or SideStore.">
 <meta property="og:image" content="https://altstore-repo.rejzek.me/img/header.jpg">
@@ -13,7 +13,7 @@
 <link rel="apple-touch-icon" href="/img/simon.png">
 <style>
   :root {
-    --bg: #0a0d10; --panel: #12171b; --line: rgba(255,255,255,.08);
+    --bg: #000; --panel: #0e0e0f; --line: rgba(255,255,255,.08);
     --text: #f2f4f5; --dim: #8d969c; --green: #16ec93;
     --r: 18px;
   }
@@ -29,7 +29,7 @@
 
   header.hero {
     position: relative; padding: 56px 0 36px;
-    background: radial-gradient(120% 80% at 50% 0%, #1d262d 0%, var(--bg) 70%);
+    background: var(--bg);
   }
   .me { display: flex; align-items: center; gap: 16px; }
   .me img { width: 64px; height: 64px; border-radius: 50%; object-fit: cover; border: 1px solid var(--line); }
@@ -46,7 +46,7 @@
     border: 1px solid var(--line); background: var(--panel); color: var(--text);
     transition: background .15s, transform .15s;
   }
-  .btn:hover { background: #1a2126; }
+  .btn:hover { background: #18181a; }
   .btn:active { transform: scale(.98); }
   .btn.primary { background: var(--green); color: #04130c; border-color: transparent; }
   .btn.primary:hover { background: #3ff1a8; }
@@ -86,7 +86,7 @@
   }
   ol.steps li::before {
     content: counter(s); position: absolute; left: 18px; top: 15px; width: 26px; height: 26px;
-    border-radius: 50%; background: #1f272d; color: var(--text); font-weight: 600; font-size: 14px;
+    border-radius: 50%; background: #1c1c1e; color: var(--text); font-weight: 600; font-size: 14px;
     display: grid; place-items: center;
   }
   ol.steps b { color: var(--text); }
