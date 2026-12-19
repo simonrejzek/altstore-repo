@@ -1,5 +1,6 @@
 {
   "name": "Simon Rejzek",
+  "identifier": "me.rejzek.altstore-repo",
   "subtitle": "Apps by Simon Rejzek, signed by you.",
   "description": "Personal AltStore source of Simon Rejzek (rejzek.me). Updates show up in AltStore and SideStore automatically.",
   "iconURL": "https://altstore-repo.rejzek.me/img/simon.png",
@@ -71,7 +72,12 @@
           "NSHealthShareUsageDescription": "Tempo reads heart rate, HRV, sleep, activity and nutrition data to calculate your scores and fill in your food log, and blood pressure readings from your cuff to calibrate its blood pressure estimate.",
           "NSLocalNetworkUsageDescription": "Tempo loads its demo data from the control server on your Mac."
         }
-      }
+      },
+      "version": "0.1.0",
+      "versionDate": "2026-12-19",
+      "versionDescription": "First public build.\n• Sign in with your Tempo account (checked by the server); nothing syncs until you do.\n• Apple Health export: sleep, HRV, resting heart rate, respiratory rate, SpO2, steps, heart rate.\n• HidrateSpark bottle sync fixes.\n• ECG on WHOOP MG (beta, in the developer menu).",
+      "downloadURL": "https://github.com/simonrejzek/altstore-repo/releases/download/tempo-0.1.0/Tempo-0.1.0.ipa",
+      "size": 328292428
     }
   ],
   "news": [

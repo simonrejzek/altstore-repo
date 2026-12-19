@@ -3,6 +3,7 @@ import { BASE, releases } from "./source.config.mjs";
 const img = (f) => `${BASE}/img/${f}`;
 const source = {
   name: "Simon Rejzek",
+  identifier: "me.rejzek.altstore-repo",
   subtitle: "Apps by Simon Rejzek, signed by you.",
   description: "Personal AltStore source of Simon Rejzek (rejzek.me). Updates show up in AltStore and SideStore automatically.",
   iconURL: img("simon.png"),
@@ -44,5 +45,10 @@ const source = {
     appID: "com.simonrejzek.tempo",
   }],
 };
+// Legacy per-app fields: AltStore 1.x and SideStore read these instead of versions[].
+for (const app of source.apps) {
+  const v = app.versions[0];
+  Object.assign(app, { version: v.version, versionDate: v.date, versionDescription: v.localizedDescription, downloadURL: v.downloadURL, size: v.size });
+}
 writeFileSync(new URL("./public/source.json", import.meta.url), JSON.stringify(source, null, 2) + "\n");
 console.log("wrote public/source.json");
