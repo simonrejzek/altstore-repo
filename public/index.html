@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Simon Rejzek · AltStore source</title>
+<meta name="description" content="Add Simon Rejzek's AltStore source to install Tempo and future apps with AltStore or SideStore.">
+<meta name="theme-color" content="#0a0d10">
+<meta property="og:title" content="Simon Rejzek · AltStore source">
+<meta property="og:description" content="Install Tempo with AltStore or SideStore.">
+<meta property="og:image" content="https://altstore-repo.rejzek.me/img/header.jpg">
+<link rel="icon" href="/img/simon.png">
+<link rel="apple-touch-icon" href="/img/simon.png">
+<style>
+  :root {
+    --bg: #0a0d10; --panel: #12171b; --line: rgba(255,255,255,.08);
+    --text: #f2f4f5; --dim: #8d969c; --green: #16ec93;
+    --r: 18px;
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0; background: var(--bg); color: var(--text);
+    font: 16px/1.5 -apple-system, BlinkMacSystemFont, "SF Pro Text", "Inter", "Segoe UI", sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+  a { color: inherit; }
+  .wrap { max-width: 760px; margin: 0 auto; padding: 0 20px; }
+
+  header.hero {
+    position: relative; padding: 56px 0 36px;
+    background: radial-gradient(120% 80% at 50% 0%, #1d262d 0%, var(--bg) 70%);
+  }
+  .me { display: flex; align-items: center; gap: 16px; }
+  .me img { width: 64px; height: 64px; border-radius: 50%; object-fit: cover; border: 1px solid var(--line); }
+  .me .who { font-weight: 600; font-size: 18px; }
+  .me .who a { text-decoration: none; color: var(--dim); font-weight: 400; font-size: 15px; display: block; }
+  .me .who a:hover { color: var(--text); }
+  h1 { font-size: clamp(34px, 7vw, 52px); line-height: 1.05; letter-spacing: -.02em; margin: 36px 0 12px; font-weight: 700; }
+  .lead { color: var(--dim); font-size: 18px; max-width: 34em; margin: 0; }
+
+  .add { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 28px; }
+  .btn {
+    display: inline-flex; align-items: center; gap: 8px; height: 48px; padding: 0 20px;
+    border-radius: 999px; font-weight: 600; font-size: 15px; text-decoration: none; cursor: pointer;
+    border: 1px solid var(--line); background: var(--panel); color: var(--text);
+    transition: background .15s, transform .15s;
+  }
+  .btn:hover { background: #1a2126; }
+  .btn:active { transform: scale(.98); }
+  .btn.primary { background: var(--green); color: #04130c; border-color: transparent; }
+  .btn.primary:hover { background: #3ff1a8; }
+  .url {
+    margin-top: 14px; display: flex; align-items: center; gap: 10px;
+    font: 14px ui-monospace, "SF Mono", Menlo, monospace; color: var(--dim);
+  }
+  .url code { background: var(--panel); border: 1px solid var(--line); padding: 6px 10px; border-radius: 8px; overflow-wrap: anywhere; }
+  .copied { color: var(--green); font-family: inherit; opacity: 0; transition: opacity .2s; }
+  .copied.on { opacity: 1; }
+
+  section { padding: 36px 0; border-top: 1px solid var(--line); }
+  h2 { font-size: 13px; letter-spacing: .12em; text-transform: uppercase; color: var(--dim); margin: 0 0 18px; font-weight: 600; }
+
+  .app { display: flex; gap: 18px; align-items: flex-start; }
+  .app > img { width: 92px; height: 92px; border-radius: 22.5%; flex: none; box-shadow: 0 8px 24px rgba(0,0,0,.4); }
+  .app h3 { margin: 2px 0 2px; font-size: 24px; letter-spacing: -.01em; }
+  .meta { color: var(--dim); font-size: 14px; display: flex; flex-wrap: wrap; gap: 6px 14px; }
+  .meta b { color: var(--text); font-weight: 600; }
+  .app p { margin: 12px 0 0; color: #c7cdd1; }
+  .pill { display: inline-block; font-size: 12px; font-weight: 600; color: var(--green); background: rgba(22,236,147,.1); padding: 3px 9px; border-radius: 999px; }
+
+  .shots {
+    display: flex; gap: 14px; overflow-x: auto; scroll-snap-type: x mandatory;
+    margin: 24px -20px 0; padding: 0 20px 10px; scrollbar-width: none;
+  }
+  .shots::-webkit-scrollbar { display: none; }
+  .shots img {
+    height: 460px; aspect-ratio: 1290 / 2796; border-radius: 28px; scroll-snap-align: start;
+    border: 1px solid var(--line); background: var(--panel); flex: none;
+  }
+
+  ol.steps { list-style: none; counter-reset: s; padding: 0; margin: 0; display: grid; gap: 12px; }
+  ol.steps li {
+    counter-increment: s; position: relative; padding: 16px 18px 16px 58px;
+    background: var(--panel); border: 1px solid var(--line); border-radius: var(--r); color: #c7cdd1;
+  }
+  ol.steps li::before {
+    content: counter(s); position: absolute; left: 18px; top: 15px; width: 26px; height: 26px;
+    border-radius: 50%; background: #1f272d; color: var(--text); font-weight: 600; font-size: 14px;
+    display: grid; place-items: center;
+  }
+  ol.steps b { color: var(--text); }
+
+  .changes { background: var(--panel); border: 1px solid var(--line); border-radius: var(--r); padding: 18px 20px; }
+  .changes .v { font-weight: 600; }
+  .changes .d { color: var(--dim); font-size: 14px; }
+  .changes ul { margin: 10px 0 0; padding-left: 18px; color: #c7cdd1; }
+
+  footer { padding: 32px 0 calc(40px + env(safe-area-inset-bottom)); color: var(--dim); font-size: 14px; border-top: 1px solid var(--line); }
+  footer a { color: var(--dim); }
+  footer a:hover { color: var(--text); }
+
+  @media (max-width: 520px) {
+    .shots img { height: 400px; }
+    .btn { flex: 1 1 auto; justify-content: center; }
+  }
+</style>
+</head>
+<body>
+<header class="hero">
+  <div class="wrap">
+    <div class="me">
+      <img src="/img/simon.png" alt="Simon Rejzek" width="64" height="64">
+      <div class="who">Simon Rejzek <a href="https://rejzek.me">rejzek.me</a></div>
+    </div>
+    <h1>My apps, on your iPhone.</h1>
+    <p class="lead">Add this source to AltStore or SideStore once. New versions show up there by themselves.</p>
+    <div class="add">
+      <a class="btn primary" href="altstore://source?url=https://altstore-repo.rejzek.me/source.json">Add to AltStore</a>
+      <a class="btn" href="sidestore://source?url=https://altstore-repo.rejzek.me/source.json">Add to SideStore</a>
+    </div>
+    <div class="url">
+      <code id="src">https://altstore-repo.rejzek.me/source.json</code>
+      <button class="btn" id="copy" style="height:34px;padding:0 14px;font-size:13px">Copy</button>
+      <span class="copied" id="copied">Copied</span>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+  <section id="apps">
+    <h2>Apps</h2>
+    <div class="app">
+      <img src="/img/tempo-icon-256.png" alt="Tempo icon" width="92" height="92">
+      <div>
+        <h3>Tempo</h3>
+        <div class="meta"><span id="ver"><b>0.1.0</b></span><span id="size"></span><span>iOS 18+</span><span class="pill">Sign-in required</span></div>
+        <p>Recovery, strain and sleep from your strap over Bluetooth, with a Health Monitor, Stress Monitor, activities, journal, nutrition and home-screen widgets. Works with HidrateSpark bottles and heart-rate straps, and can write your nights to Apple Health.</p>
+      </div>
+    </div>
+    <div class="shots">
+      <img src="/img/shot-home.jpg" alt="Home: sleep, recovery and strain" loading="lazy">
+      <img src="/img/shot-recovery.jpg" alt="Recovery details" loading="lazy">
+      <img src="/img/shot-sleep.jpg" alt="Sleep performance" loading="lazy">
+      <img src="/img/shot-strain.jpg" alt="Strain" loading="lazy">
+      <img src="/img/shot-healthMonitor.jpg" alt="Health Monitor" loading="lazy">
+    </div>
+  </section>
+
+  <section>
+    <h2>What's new</h2>
+    <div class="changes" id="changes">
+      <div class="v">Tempo 0.1.0</div><div class="d">19 December 2026</div>
+    </div>
+  </section>
+
+  <section>
+    <h2>How to install</h2>
+    <ol class="steps">
+      <li>Install <a href="https://altstore.io">AltStore</a> or <a href="https://sidestore.io">SideStore</a> on your iPhone.</li>
+      <li>On the iPhone, open this page and tap <b>Add to AltStore</b>. Or in AltStore go to <b>Sources → +</b> and paste the URL above.</li>
+      <li>Open <b>Simon Rejzek</b> in Sources and tap <b>Free</b> next to Tempo.</li>
+      <li>Open Tempo and sign in with your Tempo account.</li>
+    </ol>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    © 2026 <a href="https://rejzek.me">Simon Rejzek</a> · <a href="/source.json">source.json</a> · <a href="https://github.com/simonrejzek/altstore-repo">GitHub</a>
+  </div>
+</footer>
+
+<script>
+  document.getElementById("copy").onclick = async () => {
+    try { await navigator.clipboard.writeText(document.getElementById("src").textContent); } catch {}
+    const c = document.getElementById("copied"); c.classList.add("on"); setTimeout(() => c.classList.remove("on"), 1600);
+  };
+  // Version, size and notes come from source.json so the page never drifts from what AltStore sees.
+  fetch("/source.json").then(r => r.json()).then(s => {
+    const v = s.apps[0].versions[0];
+    document.getElementById("ver").innerHTML = `<b>${v.version}</b>`;
+    document.getElementById("size").textContent = `${Math.round(v.size / 1e6)} MB`;
+    const box = document.getElementById("changes");
+    const date = new Date(v.date + "T12:00:00").toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric" });
+    const lines = (v.localizedDescription || "").split("\n").filter(Boolean);
+    const head = lines.filter(l => !l.startsWith("•")).join(" ");
+    const items = lines.filter(l => l.startsWith("•")).map(l => `<li>${l.slice(1).trim()}</li>`).join("");
+    box.innerHTML = `<div class="v">Tempo ${v.version}</div><div class="d">${date}</div>${head ? `<p style="margin:10px 0 0;color:#c7cdd1">${head}</p>` : ""}${items ? `<ul>${items}</ul>` : ""}`;
+  }).catch(() => {});
+</script>
+</body>
+</html>

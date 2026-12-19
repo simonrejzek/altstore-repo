@@ -1,0 +1,6 @@
+name = "altstore-repo"
+compatibility_date = "2026-11-01"
+routes = [{ pattern = "altstore-repo.rejzek.me", custom_domain = true }]
+
+[assets]
+directory = "./public"

@@ -1,0 +1,48 @@
+import { writeFileSync } from "node:fs";
+import { BASE, releases } from "./source.config.mjs";
+const img = (f) => `${BASE}/img/${f}`;
+const source = {
+  name: "Simon Rejzek",
+  subtitle: "Apps by Simon Rejzek, signed by you.",
+  description: "Personal AltStore source of Simon Rejzek (rejzek.me). Updates show up in AltStore and SideStore automatically.",
+  iconURL: img("simon.png"),
+  headerURL: img("header.jpg"),
+  website: BASE,
+  tintColor: "#16EC93",
+  featuredApps: ["com.simonrejzek.tempo"],
+  apps: [{
+    name: "Tempo",
+    bundleIdentifier: "com.simonrejzek.tempo",
+    developerName: "Simon Rejzek",
+    subtitle: "Recovery, strain and sleep from your strap.",
+    localizedDescription: "Tempo reads your strap over Bluetooth and turns it into daily Recovery, Strain and Sleep scores, with a Health Monitor, Stress Monitor, activity tracking, journal, nutrition and home-screen widgets.\n\nAlso talks to HidrateSpark bottles and heart-rate straps, and can write your sleep, HRV, resting heart rate, respiratory rate, SpO2, steps and heart rate to Apple Health.\n\nA Tempo account is required. Accounts are by invitation; without signing in the app sends nothing anywhere.",
+    iconURL: img("tempo-icon.png"),
+    tintColor: "#16EC93",
+    category: "lifestyle",
+    screenshots: ["home", "recovery", "sleep", "strain", "healthMonitor"].map((s) => ({ imageURL: img(`shot-${s}.jpg`), width: 1290, height: 2796 })),
+    versions: releases["com.simonrejzek.tempo"],
+    appPermissions: {
+      entitlements: ["com.apple.developer.healthkit", "keychain-access-groups", "get-task-allow"],
+      privacy: {
+        NSBluetoothAlwaysUsageDescription: "Tempo records heart rate from your strap over Bluetooth to calculate HRV, stress and strain.",
+        NSCameraUsageDescription: "Tempo uses the camera to scan product barcodes and photograph meals.",
+        NSPhotoLibraryAddUsageDescription: "Tempo saves the share pictures you download to your photo library.",
+        NSHealthUpdateUsageDescription: "Tempo saves the sleep, HRV, resting heart rate, respiratory rate, blood oxygen, steps and heart rate it measures with your strap to Apple Health.",
+        NSHealthShareUsageDescription: "Tempo reads heart rate, HRV, sleep, activity and nutrition data to calculate your scores and fill in your food log, and blood pressure readings from your cuff to calibrate its blood pressure estimate.",
+        NSLocalNetworkUsageDescription: "Tempo loads its demo data from the control server on your Mac.",
+      },
+    },
+  }],
+  news: [{
+    title: "Tempo is here",
+    identifier: "tempo-0.1.0",
+    caption: "Recovery, strain and sleep from your strap. Sign in to start syncing.",
+    date: "2026-12-19",
+    tintColor: "#16EC93",
+    imageURL: img("header.jpg"),
+    notify: false,
+    appID: "com.simonrejzek.tempo",
+  }],
+};
+writeFileSync(new URL("./public/source.json", import.meta.url), JSON.stringify(source, null, 2) + "\n");
+console.log("wrote public/source.json");

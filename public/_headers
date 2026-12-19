@@ -1,0 +1,5 @@
+/source.json
+  Access-Control-Allow-Origin: *
+  Cache-Control: public, max-age=300
+/img/*
+  Cache-Control: public, max-age=86400
