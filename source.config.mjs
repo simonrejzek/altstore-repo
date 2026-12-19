@@ -2,6 +2,9 @@
 export const BASE = "https://altstore-repo.rejzek.me";
 export const releases = {
   "com.simonrejzek.tempo": [
+    { version: "0.1.4", buildVersion: "5", date: "2026-12-19", size: 329093675, minOSVersion: "18.0", sha256: "f61e5809479f9c181351a7eba7fd0fa9cfb3345133a94953db9cdd171b259ccd",
+      downloadURL: "https://github.com/simonrejzek/altstore-repo/releases/download/tempo-0.1.4/Tempo-0.1.4.ipa",
+      localizedDescription: "ECG rebuilt to match WHOOP.\n• ECG Instructions screen with the wrist picture and LEFT / RIGHT.\n• Hand animation, then Calibrating, then a sweeping live trace with your live heart rate.\n• 30 second countdown, contact lost restarts the reading.\n• ECG reading successful → SAVE → Add symptoms → ECG details." },
     { version: "0.1.3", buildVersion: "4", date: "2026-12-19", size: 328390047, minOSVersion: "18.0", sha256: "444becc500811735b6a616e5fec2953301ff6f1cfae51ba95cbfe8b7c15ee6fd",
       downloadURL: "https://github.com/simonrejzek/altstore-repo/releases/download/tempo-0.1.3/Tempo-0.1.3.ipa",
       localizedDescription: "Smooth live ECG.\n• The ECG waveform now draws continuously while you record, like WHOOP, instead of jumping once a second." },
