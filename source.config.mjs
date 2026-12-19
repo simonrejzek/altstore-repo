@@ -2,6 +2,9 @@
 export const BASE = "https://altstore-repo.rejzek.me";
 export const releases = {
   "com.simonrejzek.tempo": [
+    { version: "0.1.3", buildVersion: "4", date: "2026-12-19", size: 328390047, minOSVersion: "18.0", sha256: "444becc500811735b6a616e5fec2953301ff6f1cfae51ba95cbfe8b7c15ee6fd",
+      downloadURL: "https://github.com/simonrejzek/altstore-repo/releases/download/tempo-0.1.3/Tempo-0.1.3.ipa",
+      localizedDescription: "Smooth live ECG.\n• The ECG waveform now draws continuously while you record, like WHOOP, instead of jumping once a second." },
     { version: "0.1.2", buildVersion: "3", date: "2026-12-19", size: 328387152, minOSVersion: "18.0", sha256: "d7ca945581bf961c81a13da6edadc847ad1b9477dc8984d8175336c85951dc2b",
       downloadURL: "https://github.com/simonrejzek/altstore-repo/releases/download/tempo-0.1.2/Tempo-0.1.2.ipa",
       localizedDescription: "ECG fixed.\n• Tempo now starts the ECG the way the WHOOP app does; the old build sent the stop signal instead of start.\n• Live ECG waveform from the strap while you record.\n• Pick the wrist you wear your WHOOP on (left or right) before each reading, like WHOOP." },
