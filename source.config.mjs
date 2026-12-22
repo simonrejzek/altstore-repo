@@ -2,6 +2,9 @@
 export const BASE = "https://altstore-repo.rejzek.me";
 export const releases = {
   "com.simonrejzek.tempo": [
+    { version: "0.3.0", buildVersion: "8", date: "2026-12-22", size: 226344144, minOSVersion: "18.0", sha256: "3cde43bfa2593159f17ba4b144a59e19fe29c38b32adaaadf1144c29c3f4c8f9",
+      downloadURL: "https://github.com/simonrejzek/altstore-repo/releases/download/tempo-0.3.0/Tempo-0.3.0.ipa",
+      localizedDescription: "ChatGPT sign-in and much lower memory use.\n• Coach and food photos can use your ChatGPT plan. Not yet tried with a real account; OpenAI may refuse it. API keys keep working.\n• Much lower memory use, so iOS should close the app less often.\n• The keyboard no longer covers the message box in Coach.\n• Tempo sends iOS crash reports to its server: codes and code positions, not health data.\n• Your data and sign-in carry over." },
     { version: "0.2.1", buildVersion: "7", date: "2026-12-22", size: 224660106, minOSVersion: "18.0", sha256: "9573c20a28dd3dddfa71728afcf8823f25017ab077674b772ae2f6a177182667",
       downloadURL: "https://github.com/simonrejzek/altstore-repo/releases/download/tempo-0.2.1/Tempo-0.2.1.ipa",
       localizedDescription: "Records more from your WHOOP.\n• Saves movement, steps, the SpO2 signal and the asleep/awake signal second by second, and uploads them. Not yet tested on a real strap.\n• Latest screen fixes built in.\n• Your data and sign-in carry over." },
