@@ -2,6 +2,9 @@
 export const BASE = "https://altstore-repo.rejzek.me";
 export const releases = {
   "com.simonrejzek.tempo": [
+    { version: "0.2.1", buildVersion: "7", date: "2026-12-22", size: 224660106, minOSVersion: "18.0", sha256: "9573c20a28dd3dddfa71728afcf8823f25017ab077674b772ae2f6a177182667",
+      downloadURL: "https://github.com/simonrejzek/altstore-repo/releases/download/tempo-0.2.1/Tempo-0.2.1.ipa",
+      localizedDescription: "Records more from your WHOOP.\n• Saves movement, steps, the SpO2 signal and the asleep/awake signal second by second, and uploads them. Not yet tested on a real strap.\n• Latest screen fixes built in.\n• Your data and sign-in carry over." },
     { version: "0.2.0", buildVersion: "6", date: "2026-12-22", size: 224300117, minOSVersion: "18.0", sha256: "4b4b412de3f745b63808c926628fb60a765dc9d83112f616cb7fc24200aa2910",
       downloadURL: "https://github.com/simonrejzek/altstore-repo/releases/download/tempo-0.2.0/Tempo-0.2.0.ipa",
       localizedDescription: "Tempo rebuilt.\n• Screens and features now update by themselves, without a new install. A new install is needed only for native changes.\n• Your data and sign-in carry over; the old files are left in place.\n• WHOOP alarms set from the sleep planner.\n• Background sync and upload fixes.\n• New strap code, not yet proven on every strap.\n• Not in this version yet: the ECG hand animation (a still picture is shown), extra bottle control, glow and sound pages, and renamed workout labels." },
