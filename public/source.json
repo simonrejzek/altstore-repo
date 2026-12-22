@@ -50,6 +50,16 @@
       ],
       "versions": [
         {
+          "version": "0.2.0",
+          "buildVersion": "6",
+          "date": "2026-12-22",
+          "size": 224300117,
+          "minOSVersion": "18.0",
+          "sha256": "4b4b412de3f745b63808c926628fb60a765dc9d83112f616cb7fc24200aa2910",
+          "downloadURL": "https://github.com/simonrejzek/altstore-repo/releases/download/tempo-0.2.0/Tempo-0.2.0.ipa",
+          "localizedDescription": "Tempo rebuilt.\n• Screens and features now update by themselves, without a new install. A new install is needed only for native changes.\n• Your data and sign-in carry over; the old files are left in place.\n• WHOOP alarms set from the sleep planner.\n• Background sync and upload fixes.\n• New strap code, not yet proven on every strap.\n• Not in this version yet: the ECG hand animation (a still picture is shown), extra bottle control, glow and sound pages, and renamed workout labels."
+        },
+        {
           "version": "0.1.4",
           "buildVersion": "5",
           "date": "2026-12-19",
@@ -103,23 +113,31 @@
       "appPermissions": {
         "entitlements": [
           "com.apple.developer.healthkit",
+          "com.apple.developer.healthkit.access",
           "keychain-access-groups",
           "get-task-allow"
         ],
         "privacy": {
-          "NSBluetoothAlwaysUsageDescription": "Tempo records heart rate from your strap over Bluetooth to calculate HRV, stress and strain.",
+          "NSBluetoothAlwaysUsageDescription": "Tempo connects to your WHOOP, Amazfit Helio, heart-rate strap and smart bottle over Bluetooth to record heart rate, sleep, activity and water intake.",
           "NSCameraUsageDescription": "Tempo uses the camera to scan product barcodes and photograph meals.",
-          "NSPhotoLibraryAddUsageDescription": "Tempo saves the share pictures you download to your photo library.",
-          "NSHealthUpdateUsageDescription": "Tempo saves the sleep, HRV, resting heart rate, respiratory rate, blood oxygen, steps and heart rate it measures with your strap to Apple Health.",
+          "NSFaceIDUsageDescription": "Tempo uses Face ID to protect your saved sign-in.",
           "NSHealthShareUsageDescription": "Tempo reads heart rate, HRV, sleep, activity and nutrition data to calculate your scores and fill in your food log, and blood pressure readings from your cuff to calibrate its blood pressure estimate.",
-          "NSLocalNetworkUsageDescription": "Tempo loads its demo data from the control server on your Mac."
+          "NSHealthUpdateUsageDescription": "Tempo saves the sleep, HRV, resting heart rate, respiratory rate, blood oxygen, steps and heart rate it measures with your strap to Apple Health.",
+          "NSLocalNetworkUsageDescription": "Tempo loads its demo data from the control server on your Mac.",
+          "NSLocationAlwaysAndWhenInUseUsageDescription": "Tempo uses your location to keep recording a workout route while the screen is off.",
+          "NSLocationAlwaysUsageDescription": "Tempo uses your location to keep recording a workout route while the screen is off.",
+          "NSLocationWhenInUseUsageDescription": "Tempo uses your location to record the route and distance of outdoor workouts.",
+          "NSMicrophoneUsageDescription": "Tempo uses the microphone only when you record audio or video.",
+          "NSMotionUsageDescription": "Tempo uses motion data to count steps and detect movement during activities.",
+          "NSPhotoLibraryAddUsageDescription": "Tempo saves the share pictures you download to your photo library.",
+          "NSPhotoLibraryUsageDescription": "Tempo lets you choose photos, for example your profile picture or a meal."
         }
       },
-      "version": "0.1.4",
-      "versionDate": "2026-12-19",
-      "versionDescription": "ECG rebuilt to match WHOOP.\n• ECG Instructions screen with the wrist picture and LEFT / RIGHT.\n• Hand animation, then Calibrating, then a sweeping live trace with your live heart rate.\n• 30 second countdown, contact lost restarts the reading.\n• ECG reading successful → SAVE → Add symptoms → ECG details.",
-      "downloadURL": "https://github.com/simonrejzek/altstore-repo/releases/download/tempo-0.1.4/Tempo-0.1.4.ipa",
-      "size": 329093675
+      "version": "0.2.0",
+      "versionDate": "2026-12-22",
+      "versionDescription": "Tempo rebuilt.\n• Screens and features now update by themselves, without a new install. A new install is needed only for native changes.\n• Your data and sign-in carry over; the old files are left in place.\n• WHOOP alarms set from the sleep planner.\n• Background sync and upload fixes.\n• New strap code, not yet proven on every strap.\n• Not in this version yet: the ECG hand animation (a still picture is shown), extra bottle control, glow and sound pages, and renamed workout labels.",
+      "downloadURL": "https://github.com/simonrejzek/altstore-repo/releases/download/tempo-0.2.0/Tempo-0.2.0.ipa",
+      "size": 224300117
     }
   ],
   "news": [

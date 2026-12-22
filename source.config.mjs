@@ -2,6 +2,9 @@
 export const BASE = "https://altstore-repo.rejzek.me";
 export const releases = {
   "com.simonrejzek.tempo": [
+    { version: "0.2.0", buildVersion: "6", date: "2026-12-22", size: 224300117, minOSVersion: "18.0", sha256: "4b4b412de3f745b63808c926628fb60a765dc9d83112f616cb7fc24200aa2910",
+      downloadURL: "https://github.com/simonrejzek/altstore-repo/releases/download/tempo-0.2.0/Tempo-0.2.0.ipa",
+      localizedDescription: "Tempo rebuilt.\n• Screens and features now update by themselves, without a new install. A new install is needed only for native changes.\n• Your data and sign-in carry over; the old files are left in place.\n• WHOOP alarms set from the sleep planner.\n• Background sync and upload fixes.\n• New strap code, not yet proven on every strap.\n• Not in this version yet: the ECG hand animation (a still picture is shown), extra bottle control, glow and sound pages, and renamed workout labels." },
     { version: "0.1.4", buildVersion: "5", date: "2026-12-19", size: 329093675, minOSVersion: "18.0", sha256: "f61e5809479f9c181351a7eba7fd0fa9cfb3345133a94953db9cdd171b259ccd",
       downloadURL: "https://github.com/simonrejzek/altstore-repo/releases/download/tempo-0.1.4/Tempo-0.1.4.ipa",
       localizedDescription: "ECG rebuilt to match WHOOP.\n• ECG Instructions screen with the wrist picture and LEFT / RIGHT.\n• Hand animation, then Calibrating, then a sweeping live trace with your live heart rate.\n• 30 second countdown, contact lost restarts the reading.\n• ECG reading successful → SAVE → Add symptoms → ECG details." },
