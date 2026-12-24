@@ -2,6 +2,9 @@
 export const BASE = "https://altstore-repo.rejzek.me";
 export const releases = {
   "com.simonrejzek.tempo": [
+    { version: "0.5.1", buildVersion: "11", date: "2026-12-24", size: 227118064, minOSVersion: "18.0", sha256: "0bca0f5ba33f8013fd81cb12de5bd1add61ea10e27e7a82b6da2d4ff15ff5c85",
+      downloadURL: "https://github.com/simonrejzek/altstore-repo/releases/download/tempo-0.5.1/Tempo-0.5.1.ipa",
+      localizedDescription: "Your night should be there when you wake up.\n• Fixed: after a dropped connection Tempo could get stuck and stop syncing for the rest of the night.\n• iOS can now also wake Tempo in the background to sync the strap.\n• Your scores appear by themselves as soon as the data is in.\n• An orange arrow on the strap icon shows that data is still coming in, and the device page shows up to what time you have data.\n• Your data and sign-in carry over." },
     { version: "0.5.0", buildVersion: "10", date: "2026-12-23", size: 227101761, minOSVersion: "18.0", sha256: "4765b8959338600c119708f0b0afaa7a5dbf0d8da4396c4ad70b5d7feeb262b8",
       downloadURL: "https://github.com/simonrejzek/altstore-repo/releases/download/tempo-0.5.0/Tempo-0.5.0.ipa",
       localizedDescription: "Run recording with GPS.\n• Track Route now works: live distance and pace, also with the screen off, and a map of the route afterwards. Tested in the simulator only so far.\n• VO2 max can use your outdoor runs once you have three good ones of 15 minutes or more. It is an estimate.\n• Your route stays on this phone. For runs, speed, height and heart rate go to your Tempo server.\n• Bottle reminders: shows when the next one is due, and a button to test one.\n• Your data and sign-in carry over." },
