@@ -2,6 +2,9 @@
 export const BASE = "https://altstore-repo.rejzek.me";
 export const releases = {
   "com.simonrejzek.tempo": [
+    { version: "0.6.3", buildVersion: "15", date: "2026-12-25", size: 260401362, minOSVersion: "18.0", sha256: "84c324f756e80eaa8f4d45e82d3255046790e98f2ac6ab9999f3201f04c3c491",
+      downloadURL: "https://github.com/simonrejzek/altstore-repo/releases/download/tempo-0.6.3/Tempo-0.6.3.ipa",
+      localizedDescription: "Live heart rate only where you need it.\n• The strap streams live heart rate only on Health Monitor and while a workout or breathing session is running, no longer whenever Tempo is open.\n• Start Activity shows -- until you start, unless a chest strap is connected.\n• Install it over the old version to keep your data.\n• Not yet tested on a real strap." },
     { version: "0.6.2", buildVersion: "14", date: "2026-12-25", size: 260398177, minOSVersion: "18.0", sha256: "fb9ef1b89aa7879e72e757d6b259cc367a35d4a4c98e6c0f4ad221a3ee8365f8",
       downloadURL: "https://github.com/simonrejzek/altstore-repo/releases/download/tempo-0.6.2/Tempo-0.6.2.ipa",
       localizedDescription: "Less strap battery use at night.\n• Live heart rate no longer runs all night. It runs only while Tempo is open and during workouts. The strap still records every second.\n• Tempo now syncs when the strap sends its status message, about every 10 minutes, as the WHOOP app does.\n• A forgotten workout stops live heart rate with the phone locked after 4 hours.\n• Install it over the old version to keep your data.\n• Not yet tested on a real strap." },
