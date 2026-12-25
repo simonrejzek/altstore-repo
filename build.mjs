@@ -17,7 +17,7 @@ const source = {
     bundleIdentifier: "com.simonrejzek.tempo",
     developerName: "Simon Rejzek",
     subtitle: "Recovery, strain and sleep from your strap.",
-    localizedDescription: "Tempo reads your strap over Bluetooth and turns it into daily Recovery, Strain and Sleep scores, with a Health Monitor, Stress Monitor, activity tracking, journal, nutrition and home-screen widgets.\n\nAlso talks to HidrateSpark bottles and heart-rate straps, and can write your sleep, HRV, resting heart rate, respiratory rate, SpO2, steps and heart rate to Apple Health.\n\nA Tempo account is required. Accounts are by invitation; without signing in the app sends nothing anywhere.",
+    localizedDescription: "Tempo reads your strap over Bluetooth and turns it into daily Recovery, Strain and Sleep scores, with a Health Monitor, Stress Monitor, activity tracking, journal, nutrition and home-screen widgets.\n\nAlso talks to HidrateSpark bottles and heart-rate straps, and can write your sleep, HRV, resting heart rate, respiratory rate, SpO2, steps and heart rate to Apple Health.\n\nNo account and no server: your data is stored and your scores are calculated on your phone.",
     iconURL: img("tempo-icon.png"),
     tintColor: "#000000",
     category: "lifestyle",
@@ -45,7 +45,7 @@ const source = {
   news: [{
     title: "Tempo is here",
     identifier: "tempo-0.1.0",
-    caption: "Recovery, strain and sleep from your strap. Sign in to start syncing.",
+    caption: "Recovery, strain and sleep from your strap. Everything stays on your phone.",
     date: "2026-12-19",
     tintColor: "#000000",
     imageURL: img("header.jpg"),

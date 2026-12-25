@@ -2,6 +2,9 @@
 export const BASE = "https://altstore-repo.rejzek.me";
 export const releases = {
   "com.simonrejzek.tempo": [
+    { version: "0.6.0", buildVersion: "12", date: "2026-12-25", size: 260394818, minOSVersion: "18.0", sha256: "2a0344263ca944cea0a7684d3537b49308f72a55d74da873da9cc2bc7382bf2d",
+      downloadURL: "https://github.com/simonrejzek/altstore-repo/releases/download/tempo-0.6.0/Tempo-0.6.0.ipa",
+      localizedDescription: "Everything now runs on your phone.\n• No server and no sign-in: your data is stored and your scores are calculated on this phone.\n• Works without internet. Exercise pictures and guides are built in.\n• Widgets and the watch show the last scores the app calculated.\n• Install it over the old version. Deleting the app deletes your data, so keep iPhone backups on.\n• Tested in the simulator; strap sync with this version has not been tried on a phone yet." },
     { version: "0.5.1", buildVersion: "11", date: "2026-12-24", size: 227118064, minOSVersion: "18.0", sha256: "0bca0f5ba33f8013fd81cb12de5bd1add61ea10e27e7a82b6da2d4ff15ff5c85",
       downloadURL: "https://github.com/simonrejzek/altstore-repo/releases/download/tempo-0.5.1/Tempo-0.5.1.ipa",
       localizedDescription: "Your night should be there when you wake up.\n• Fixed: after a dropped connection Tempo could get stuck and stop syncing for the rest of the night.\n• iOS can now also wake Tempo in the background to sync the strap.\n• Your scores appear by themselves as soon as the data is in.\n• An orange arrow on the strap icon shows that data is still coming in, and the device page shows up to what time you have data.\n• Your data and sign-in carry over." },

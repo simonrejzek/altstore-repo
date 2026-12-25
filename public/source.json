@@ -17,7 +17,7 @@
       "bundleIdentifier": "com.simonrejzek.tempo",
       "developerName": "Simon Rejzek",
       "subtitle": "Recovery, strain and sleep from your strap.",
-      "localizedDescription": "Tempo reads your strap over Bluetooth and turns it into daily Recovery, Strain and Sleep scores, with a Health Monitor, Stress Monitor, activity tracking, journal, nutrition and home-screen widgets.\n\nAlso talks to HidrateSpark bottles and heart-rate straps, and can write your sleep, HRV, resting heart rate, respiratory rate, SpO2, steps and heart rate to Apple Health.\n\nA Tempo account is required. Accounts are by invitation; without signing in the app sends nothing anywhere.",
+      "localizedDescription": "Tempo reads your strap over Bluetooth and turns it into daily Recovery, Strain and Sleep scores, with a Health Monitor, Stress Monitor, activity tracking, journal, nutrition and home-screen widgets.\n\nAlso talks to HidrateSpark bottles and heart-rate straps, and can write your sleep, HRV, resting heart rate, respiratory rate, SpO2, steps and heart rate to Apple Health.\n\nNo account and no server: your data is stored and your scores are calculated on your phone.",
       "iconURL": "https://altstore-repo.rejzek.me/img/tempo-icon.png",
       "tintColor": "#000000",
       "category": "lifestyle",
@@ -49,6 +49,16 @@
         }
       ],
       "versions": [
+        {
+          "version": "0.6.0",
+          "buildVersion": "12",
+          "date": "2026-12-25",
+          "size": 260394818,
+          "minOSVersion": "18.0",
+          "sha256": "2a0344263ca944cea0a7684d3537b49308f72a55d74da873da9cc2bc7382bf2d",
+          "downloadURL": "https://github.com/simonrejzek/altstore-repo/releases/download/tempo-0.6.0/Tempo-0.6.0.ipa",
+          "localizedDescription": "Everything now runs on your phone.\n• No server and no sign-in: your data is stored and your scores are calculated on this phone.\n• Works without internet. Exercise pictures and guides are built in.\n• Widgets and the watch show the last scores the app calculated.\n• Install it over the old version. Deleting the app deletes your data, so keep iPhone backups on.\n• Tested in the simulator; strap sync with this version has not been tried on a phone yet."
+        },
         {
           "version": "0.5.1",
           "buildVersion": "11",
@@ -113,18 +123,18 @@
           "NSPhotoLibraryUsageDescription": "Tempo lets you choose photos, for example your profile picture or a meal."
         }
       },
-      "version": "0.5.1",
-      "versionDate": "2026-12-24",
-      "versionDescription": "Your night should be there when you wake up.\n• Fixed: after a dropped connection Tempo could get stuck and stop syncing for the rest of the night.\n• iOS can now also wake Tempo in the background to sync the strap.\n• Your scores appear by themselves as soon as the data is in.\n• An orange arrow on the strap icon shows that data is still coming in, and the device page shows up to what time you have data.\n• Your data and sign-in carry over.",
-      "downloadURL": "https://github.com/simonrejzek/altstore-repo/releases/download/tempo-0.5.1/Tempo-0.5.1.ipa",
-      "size": 227118064
+      "version": "0.6.0",
+      "versionDate": "2026-12-25",
+      "versionDescription": "Everything now runs on your phone.\n• No server and no sign-in: your data is stored and your scores are calculated on this phone.\n• Works without internet. Exercise pictures and guides are built in.\n• Widgets and the watch show the last scores the app calculated.\n• Install it over the old version. Deleting the app deletes your data, so keep iPhone backups on.\n• Tested in the simulator; strap sync with this version has not been tried on a phone yet.",
+      "downloadURL": "https://github.com/simonrejzek/altstore-repo/releases/download/tempo-0.6.0/Tempo-0.6.0.ipa",
+      "size": 260394818
     }
   ],
   "news": [
     {
       "title": "Tempo is here",
       "identifier": "tempo-0.1.0",
-      "caption": "Recovery, strain and sleep from your strap. Sign in to start syncing.",
+      "caption": "Recovery, strain and sleep from your strap. Everything stays on your phone.",
       "date": "2026-12-19",
       "tintColor": "#000000",
       "imageURL": "https://altstore-repo.rejzek.me/img/header.jpg",
