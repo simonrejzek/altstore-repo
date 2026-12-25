@@ -2,6 +2,9 @@
 export const BASE = "https://altstore-repo.rejzek.me";
 export const releases = {
   "com.simonrejzek.tempo": [
+    { version: "0.6.1", buildVersion: "13", date: "2026-12-25", size: 260398999, minOSVersion: "18.0", sha256: "1e5623d8da164f161bb6eaa6dee0ad92ac9709492b725b16f094f7c17790a465",
+      downloadURL: "https://github.com/simonrejzek/altstore-repo/releases/download/tempo-0.6.1/Tempo-0.6.1.ipa",
+      localizedDescription: "Easier on your strap's battery, and alarm fixes.\n• Unlocking your phone no longer makes Tempo set up the strap connection again.\n• Live heart rate now runs only while Tempo is open, during workouts and from 21:00 to 10:00. The strap still records every second.\n• Turning an alarm off now works. Before, Tempo kept retrying every minute.\n• Test Buzz no longer erases your alarm.\n• The strap's battery level updates by itself.\n• Install it over the old version to keep your data.\n• Not yet tested on a real strap." },
     { version: "0.6.0", buildVersion: "12", date: "2026-12-25", size: 260394818, minOSVersion: "18.0", sha256: "2a0344263ca944cea0a7684d3537b49308f72a55d74da873da9cc2bc7382bf2d",
       downloadURL: "https://github.com/simonrejzek/altstore-repo/releases/download/tempo-0.6.0/Tempo-0.6.0.ipa",
       localizedDescription: "Everything now runs on your phone.\n• No server and no sign-in: your data is stored and your scores are calculated on this phone.\n• Works without internet. Exercise pictures and guides are built in.\n• Widgets and the watch show the last scores the app calculated.\n• Install it over the old version. Deleting the app deletes your data, so keep iPhone backups on.\n• Tested in the simulator; strap sync with this version has not been tried on a phone yet." },
