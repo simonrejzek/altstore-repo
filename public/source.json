@@ -50,6 +50,16 @@
       ],
       "versions": [
         {
+          "version": "0.8.1",
+          "buildVersion": "19",
+          "date": "2026-12-27",
+          "size": 261183191,
+          "minOSVersion": "18.0",
+          "sha256": "9362e5209498dcd27463a2d3c93c64b1ad83acd8201bf64d46cfac4a6417ee3e",
+          "downloadURL": "https://github.com/simonrejzek/altstore-repo/releases/download/tempo-0.8.1/Tempo-0.8.1.ipa",
+          "localizedDescription": "Fixes a wrong bedtime.\n• Waking up in the middle of the night with a raised heart rate no longer makes Tempo start your night there.\n• A quiet evening on the sofa is less likely to count as sleep.\n• Last night is worked out again after the update, with its sleep, recovery and strain. Times you edited yourself stay as they are.\n• Sleep Goal and In The Green alarms use the corrected night.\n• Lying awake in bed without moving for more than an hour can still count as sleep.\n• Install it over the old version to keep your data."
+        },
+        {
           "version": "0.8.0",
           "buildVersion": "18",
           "date": "2026-12-27",
@@ -163,11 +173,11 @@
           "NSPhotoLibraryUsageDescription": "Tempo lets you choose photos, for example your profile picture or a meal."
         }
       },
-      "version": "0.8.0",
+      "version": "0.8.1",
       "versionDate": "2026-12-27",
-      "versionDescription": "Works much more like the WHOOP app.\n• Strap: fewer syncs and no more retries at every unlock. The long wait in the morning and the stuck upload are fixed.\n• Sleep: wrong bedtimes are fixed, and naps over an hour are found. Restless nights get deep sleep again.\n• Alarms: more reliable. Sleep Goal buzzes early and again at the latest time.\n• Stress: zoom, past days and naps.\n• Activities: new live screen, lock-screen card, detected activities, merge with undo.\n• Home opens faster and goes back a year.\n• Strength: medals, rest-end buzz, no more lost or doubled sets.\n• Health: add your own VO₂ max. Weekly zone and strength times are corrected.\n• Weekly plans with your own goals, more widgets, metric or imperial units.\n• Some past scores can change slightly after the update.\n• Install it over the old version to keep your data.\n• Alarms, syncing and battery use are not yet tested on a real strap. Set a backup alarm for the first nights.",
-      "downloadURL": "https://github.com/simonrejzek/altstore-repo/releases/download/tempo-0.8.0/Tempo-0.8.0.ipa",
-      "size": 261182401
+      "versionDescription": "Fixes a wrong bedtime.\n• Waking up in the middle of the night with a raised heart rate no longer makes Tempo start your night there.\n• A quiet evening on the sofa is less likely to count as sleep.\n• Last night is worked out again after the update, with its sleep, recovery and strain. Times you edited yourself stay as they are.\n• Sleep Goal and In The Green alarms use the corrected night.\n• Lying awake in bed without moving for more than an hour can still count as sleep.\n• Install it over the old version to keep your data.",
+      "downloadURL": "https://github.com/simonrejzek/altstore-repo/releases/download/tempo-0.8.1/Tempo-0.8.1.ipa",
+      "size": 261183191
     }
   ],
   "news": [
