@@ -50,6 +50,16 @@
       ],
       "versions": [
         {
+          "version": "0.8.0",
+          "buildVersion": "18",
+          "date": "2026-12-27",
+          "size": 261182401,
+          "minOSVersion": "18.0",
+          "sha256": "30976c18705b1300a856e3e88e1721c55dfe7f40fe34417c9289d87d764b9c29",
+          "downloadURL": "https://github.com/simonrejzek/altstore-repo/releases/download/tempo-0.8.0/Tempo-0.8.0.ipa",
+          "localizedDescription": "Works much more like the WHOOP app.\n• Strap: fewer syncs and no more retries at every unlock. The long wait in the morning and the stuck upload are fixed.\n• Sleep: wrong bedtimes are fixed, and naps over an hour are found. Restless nights get deep sleep again.\n• Alarms: more reliable. Sleep Goal buzzes early and again at the latest time.\n• Stress: zoom, past days and naps.\n• Activities: new live screen, lock-screen card, detected activities, merge with undo.\n• Home opens faster and goes back a year.\n• Strength: medals, rest-end buzz, no more lost or doubled sets.\n• Health: add your own VO₂ max. Weekly zone and strength times are corrected.\n• Weekly plans with your own goals, more widgets, metric or imperial units.\n• Some past scores can change slightly after the update.\n• Install it over the old version to keep your data.\n• Alarms, syncing and battery use are not yet tested on a real strap. Set a backup alarm for the first nights."
+        },
+        {
           "version": "0.6.3",
           "buildVersion": "15",
           "date": "2026-12-25",
@@ -139,7 +149,7 @@
         ],
         "privacy": {
           "NSBluetoothAlwaysUsageDescription": "Tempo connects to your WHOOP, Amazfit Helio, heart-rate strap and smart bottle over Bluetooth to record heart rate, sleep, activity and water intake.",
-          "NSCameraUsageDescription": "Tempo uses the camera to scan product barcodes and photograph meals.",
+          "NSCameraUsageDescription": "Tempo uses the camera to scan product barcodes, photograph meals and add photos to a coach conversation.",
           "NSFaceIDUsageDescription": "Tempo uses Face ID to protect your saved sign-in.",
           "NSHealthShareUsageDescription": "Tempo reads heart rate, HRV, sleep, activity and nutrition data to calculate your scores and fill in your food log, and blood pressure readings from your cuff to calibrate its blood pressure estimate.",
           "NSHealthUpdateUsageDescription": "Tempo saves the sleep, HRV, resting heart rate, respiratory rate, blood oxygen, steps and heart rate it measures with your strap to Apple Health.",
@@ -153,11 +163,11 @@
           "NSPhotoLibraryUsageDescription": "Tempo lets you choose photos, for example your profile picture or a meal."
         }
       },
-      "version": "0.6.3",
-      "versionDate": "2026-12-25",
-      "versionDescription": "Live heart rate only where you need it.\n• The strap streams live heart rate only on Health Monitor and while a workout or breathing session is running, no longer whenever Tempo is open.\n• Start Activity shows -- until you start, unless a chest strap is connected.\n• Install it over the old version to keep your data.\n• Not yet tested on a real strap.",
-      "downloadURL": "https://github.com/simonrejzek/altstore-repo/releases/download/tempo-0.6.3/Tempo-0.6.3.ipa",
-      "size": 260401362
+      "version": "0.8.0",
+      "versionDate": "2026-12-27",
+      "versionDescription": "Works much more like the WHOOP app.\n• Strap: fewer syncs and no more retries at every unlock. The long wait in the morning and the stuck upload are fixed.\n• Sleep: wrong bedtimes are fixed, and naps over an hour are found. Restless nights get deep sleep again.\n• Alarms: more reliable. Sleep Goal buzzes early and again at the latest time.\n• Stress: zoom, past days and naps.\n• Activities: new live screen, lock-screen card, detected activities, merge with undo.\n• Home opens faster and goes back a year.\n• Strength: medals, rest-end buzz, no more lost or doubled sets.\n• Health: add your own VO₂ max. Weekly zone and strength times are corrected.\n• Weekly plans with your own goals, more widgets, metric or imperial units.\n• Some past scores can change slightly after the update.\n• Install it over the old version to keep your data.\n• Alarms, syncing and battery use are not yet tested on a real strap. Set a backup alarm for the first nights.",
+      "downloadURL": "https://github.com/simonrejzek/altstore-repo/releases/download/tempo-0.8.0/Tempo-0.8.0.ipa",
+      "size": 261182401
     }
   ],
   "news": [

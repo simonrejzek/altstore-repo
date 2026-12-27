@@ -27,7 +27,7 @@ const source = {
       entitlements: ["com.apple.developer.healthkit", "com.apple.developer.healthkit.access", "keychain-access-groups", "get-task-allow"],
       privacy: {
         NSBluetoothAlwaysUsageDescription: "Tempo connects to your WHOOP, Amazfit Helio, heart-rate strap and smart bottle over Bluetooth to record heart rate, sleep, activity and water intake.",
-        NSCameraUsageDescription: "Tempo uses the camera to scan product barcodes and photograph meals.",
+        NSCameraUsageDescription: "Tempo uses the camera to scan product barcodes, photograph meals and add photos to a coach conversation.",
         NSFaceIDUsageDescription: "Tempo uses Face ID to protect your saved sign-in.",
         NSHealthShareUsageDescription: "Tempo reads heart rate, HRV, sleep, activity and nutrition data to calculate your scores and fill in your food log, and blood pressure readings from your cuff to calibrate its blood pressure estimate.",
         NSHealthUpdateUsageDescription: "Tempo saves the sleep, HRV, resting heart rate, respiratory rate, blood oxygen, steps and heart rate it measures with your strap to Apple Health.",
