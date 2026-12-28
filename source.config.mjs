@@ -2,6 +2,9 @@
 export const BASE = "https://altstore-repo.rejzek.me";
 export const releases = {
   "com.simonrejzek.tempo": [
+    { version: "0.8.2", buildVersion: "20", date: "2026-12-28", size: 261184206, minOSVersion: "18.0", sha256: "a9fd1603cc17456bf645f24dab76dc425d79a739be7843f5abf46052bc1ebd5c",
+      downloadURL: "https://github.com/simonrejzek/altstore-repo/releases/download/tempo-0.8.2/Tempo-0.8.2.ipa",
+      localizedDescription: "Fixes a late bedtime and a false nap.\n• A restless start with a raised heart rate no longer makes your night begin too late.\n• Sitting very still while awake is less likely to count as a nap. Naps of 60–90 minutes now also need a calm heart rate.\n• If the strap loses your pulse for a while, those minutes no longer push HRV and Recovery too high.\n• Recent nights are worked out again after the update, so some scores can change. Times you edited yourself stay as they are.\n• Lying still while awake can still count as sleep. You can correct it with Edit.\n• Install it over the old version to keep your data." },
     { version: "0.8.1", buildVersion: "19", date: "2026-12-27", size: 261183191, minOSVersion: "18.0", sha256: "9362e5209498dcd27463a2d3c93c64b1ad83acd8201bf64d46cfac4a6417ee3e",
       downloadURL: "https://github.com/simonrejzek/altstore-repo/releases/download/tempo-0.8.1/Tempo-0.8.1.ipa",
       localizedDescription: "Fixes a wrong bedtime.\n• Waking up in the middle of the night with a raised heart rate no longer makes Tempo start your night there.\n• A quiet evening on the sofa is less likely to count as sleep.\n• Last night is worked out again after the update, with its sleep, recovery and strain. Times you edited yourself stay as they are.\n• Sleep Goal and In The Green alarms use the corrected night.\n• Lying awake in bed without moving for more than an hour can still count as sleep.\n• Install it over the old version to keep your data." },
